@@ -4,6 +4,33 @@ One row per question. 117 tests x 3 stages x 3 questions = **1,053 rows**. Nothi
 a model at generation or answering time except `prompt` (and, for an edit stage, the edit fields);
 the ground-truth fields are marked **hidden** and are used only for scoring.
 
+## Coverage
+
+| Audio type | Tests | Questions |
+|---|---|---|
+| 🗣️ **Speech** | 39 | 351 |
+| 🔊 **Sound** | 39 | 351 |
+| 🎵 **Music** | 39 | 351 |
+
+| Task family | Share of questions | Tasks |
+|---|---|---|
+| **A** Scene composition, sources & preservation | 16.2% | Source addition, Source substitution, Source subtraction |
+| **B** Physical causality, materials & forces | 15.4% | Material outcome, Suppressed default, Force magnitude |
+| **C** Scene acoustics, channel & placement | 18.8% | Channel transfer, Prominence balance, Source motion, Selective channel |
+| **D** Temporal structure, order & count | 28.2% | Count integrity, Event order, Intensity trajectory, Duration tempo, Synchronization |
+| **E** Interaction dynamics, intent & delivery | 21.4% | Conversational repair, Prosody delivery, Speaker continuity, Reaction significance, Affective congruence, Lexical substitution |
+
+| Audio domain | Tests | Questions |
+|---|---|---|
+| Home and living space | 21 | 189 |
+| Live performance | 17 | 153 |
+| Studio and rehearsal | 17 | 153 |
+| Office and institution | 15 | 135 |
+| Street and transport | 14 | 126 |
+| Crowd and venue | 12 | 108 |
+| Workshop and machinery | 11 | 99 |
+| Outdoors and nature | 10 | 90 |
+
 ## Identity
 
 | Column | Type | Example | Notes |

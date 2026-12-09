@@ -1,4 +1,4 @@
-"""Dataset constants and loaders for the TORUS benchmark.
+"""Dataset constants and loaders for TORUS: A Unified Closed-Loop Benchmark for Unified Audio Models.
 
 TORUS is a closed-loop benchmark: a model generates a 3-stage audio chain per test, then answers
 questions about its OWN clips. One row per question; 117 tests x 3 stages x 3 questions = 1,053.
