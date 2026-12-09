@@ -1,0 +1,5 @@
+# Core: load the dataset, run a model adapter, score coherence. Python 3.10 or newer.
+# Model weights and each model's own dependencies are installed separately (see models/README.md).
+numpy
+soundfile
+tqdm

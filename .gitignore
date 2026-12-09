@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# downloaded tests (python -m eval.fetch) and run outputs
+data/
+outputs/
+results/
+clips/
+*.wav
+predictions*.json

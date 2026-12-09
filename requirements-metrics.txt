@@ -1,0 +1,21 @@
+# Optional objective audio metrics (python -m eval.score --metrics ...). Each is loaded only when
+# requested, so install only what you use.
+torch
+librosa
+scipy
+
+# wer: Whisper large-v3 transcripts scored with jiwer (3.0 or newer)
+openai-whisper
+jiwer>=3.0
+
+# cm: correct modality with CLAP (laion/clap-htsat-unfused)
+transformers
+
+# kl: PaSST AudioSet tag distributions
+hear21passt
+
+# fad: Frechet audio distance with VGGish embeddings
+frechet-audio-distance
+
+# pq: audiobox-aesthetics production quality
+audiobox-aesthetics
